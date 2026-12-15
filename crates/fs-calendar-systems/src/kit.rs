@@ -3,7 +3,7 @@
 //! Pattern: Template Method – one function per trait runs the rows of the contract against any object; a new
 //! system or rule is added by passing it here, not by writing new tests. Rows panic with the object's name.
 
-use fs_types::{BasicValue, Date};
+use fs_kernel_types::{BasicValue, Date};
 
 use crate::{CalendarCode, Computus, Fields, System, SystemMonth};
 

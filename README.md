@@ -12,7 +12,7 @@ A small library: convert a day between calendar systems (Gregorian, Hebrew, Isla
 
 ## For developers
 
-- Crate `fs-calendar-systems`. `CalendarSystem` is a checked BCP 47 `-u-ca-` keyword, resolved by one registry to an object behind the trait `System`; `SystemDate` is a day that exists in its system and converts to and from `fs_types::Date`; `Computus` has the objects `Western` and `Orthodox`.
+- Crate `fs-calendar-systems`. `CalendarSystem` is a checked BCP 47 `-u-ca-` keyword, resolved by one registry to an object behind the trait `System`; `SystemDate` is a day that exists in its system and converts to and from `fs_kernel_types::Date`; `Computus` has the objects `Western` and `Orthodox`.
 - It stands on `icu_calendar` (ICU4X) and `computus`, both pinned exactly; none of their types is in the interface. The conformance rows are in `fs_calendar_systems::kit`.
 - Licence: MIT OR Apache-2.0 (the ICU4X data is under the Unicode-3.0 licence).
 

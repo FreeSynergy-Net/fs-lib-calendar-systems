@@ -10,7 +10,7 @@
 //! Orthodox between 4 April and 8 May Gregorian, difference 0, 7, 28 or 35 days).
 
 use fs_calendar_systems::{CalendarSystem, Computus, Orthodox, SystemDate, SystemMonth, Western};
-use fs_types::{BasicValue, Date};
+use fs_kernel_types::{BasicValue, Date};
 
 fn rows(text: &str) -> Vec<(i32, u8, u8)> {
     text.lines()

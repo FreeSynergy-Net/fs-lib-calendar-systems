@@ -1,7 +1,7 @@
 //! Round trips Gregorian <-> every system over a long range of days, and conversion between two systems.
 
 use fs_calendar_systems::{CalendarSystem, SystemDate};
-use fs_types::{BasicValue, Date};
+use fs_kernel_types::{BasicValue, Date};
 
 #[test]
 fn every_system_round_trips_every_ninth_day_of_the_whole_date_range_it_can_count() {

@@ -1,7 +1,7 @@
 //! Hostile rows: days that do not exist, limits, unknown names.
 
 use fs_calendar_systems::{CalendarCode, CalendarSystem, SystemDate, SystemMonth};
-use fs_types::{BasicValue, Date};
+use fs_kernel_types::{BasicValue, Date};
 
 fn system(name: &str) -> CalendarSystem {
     CalendarSystem::parse(name).expect("registered")
@@ -11,7 +11,9 @@ fn month(n: u8) -> SystemMonth {
     SystemMonth::new(n).expect("1..=13")
 }
 
-fn code<T: std::fmt::Debug>(r: Result<T, fs_types::coded::Coded<CalendarCode>>) -> CalendarCode {
+fn code<T: std::fmt::Debug>(
+    r: Result<T, fs_kernel_types::coded::Coded<CalendarCode>>,
+) -> CalendarCode {
     r.expect_err("must be refused").code()
 }
 

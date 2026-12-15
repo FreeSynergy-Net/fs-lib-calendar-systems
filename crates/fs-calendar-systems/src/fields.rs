@@ -3,7 +3,7 @@
 //! Pattern: Value object – a checked month (number and leap flag) and the plain year and day fields a `System`
 //! reads and writes. Whether the day exists is the system's to say (`System::day_of`).
 
-use fs_types::coded::Coded;
+use fs_kernel_types::coded::Coded;
 
 use crate::CalendarCode;
 

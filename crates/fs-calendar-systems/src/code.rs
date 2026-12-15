@@ -1,9 +1,9 @@
 //! Why a calendar request is refused, as codes (ADR 0057).
 //!
-//! Pattern: Value object – the catalog of this crate behind the shared `ErrorCode` of `fs-types`; a failure is a
+//! Pattern: Value object – the catalog of this crate behind the shared `ErrorCode` of `fs-kernel-types`; a failure is a
 //! `Coded<CalendarCode>`, and the program words it under `calendar-error-<name>`.
 
-use fs_types::coded::{Coded, ErrorCode};
+use fs_kernel_types::coded::{Coded, ErrorCode};
 
 /// What is wrong.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]

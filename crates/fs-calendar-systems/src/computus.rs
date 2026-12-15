@@ -4,8 +4,8 @@
 //! `computus` crate (Gregorian and Julian formulas); the Orthodox date is its Julian Easter mapped to Gregorian
 //! through the registry's `julian` system, so no calendar arithmetic is written here.
 
-use fs_types::coded::Coded;
-use fs_types::{BasicValue, Date};
+use fs_kernel_types::coded::Coded;
+use fs_kernel_types::{BasicValue, Date};
 
 use crate::{CalendarCode, CalendarSystem, SystemDate, SystemMonth};
 

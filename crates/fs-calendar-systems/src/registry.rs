@@ -6,8 +6,8 @@
 
 use std::sync::LazyLock;
 
-use fs_types::coded::Coded;
-use fs_types::{BasicValue, Date};
+use fs_kernel_types::coded::Coded;
+use fs_kernel_types::{BasicValue, Date};
 use icu_calendar::types::{Month, YearInput};
 use icu_calendar::{AnyCalendar, AnyCalendarKind, Date as IcuDate, Iso, Ref};
 

@@ -1,7 +1,7 @@
 //! Converts a day between calendar systems and computes the movable date of Easter.
 //!
 //! Pattern: Adapter – a thin hull around `icu_calendar` (the calendars, in the registry) and `computus` (Easter);
-//! no type of the two foreign crates is in a public signature. The date is the shared `fs_types::Date`.
+//! no type of the two foreign crates is in a public signature. The date is the shared `fs_kernel_types::Date`.
 //!
 //! * [`CalendarSystem`] is a checked name (BCP 47 `-u-ca-` keyword), resolved by the one registry to an object
 //!   behind the trait [`System`].

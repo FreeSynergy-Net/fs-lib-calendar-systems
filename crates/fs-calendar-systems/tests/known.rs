@@ -15,7 +15,7 @@
 //!   Months and days of these systems are covered by the round-trip and kit rows, not by cited values.
 
 use fs_calendar_systems::{CalendarSystem, SystemDate};
-use fs_types::{BasicValue, Date};
+use fs_kernel_types::{BasicValue, Date};
 
 fn on_2026_12_15(name: &str) -> SystemDate {
     let sys = CalendarSystem::parse(name).expect("registered");
