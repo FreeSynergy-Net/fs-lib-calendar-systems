@@ -1,10 +1,20 @@
 # fs-lib-calendar-systems
 
-A library that converts a day between calendar systems (Hebrew, Islamic, Julian, Coptic, Ethiopian, Persian, Chinese and more) and computes the standard movable dates (Western and Orthodox Easter). It wraps existing crates behind one small interface; it knows nothing about holidays, regions or people.
+Calendar conversion and movable dates for FreeSynergy programs. Built with help from Claude (AI, by Anthropic); a person reviews what is published.
 
-## Status
+## Deutsch
 
-Nothing is built yet. This repo holds the idea and its open items (see CHECKLIST.md).
+Eine kleine Bibliothek: einen Tag zwischen Kalendersystemen umrechnen (gregorianisch, hebräisch, islamisch, julianisch, chinesisch, koptisch, äthiopisch, persisch und weitere) und das bewegliche Datum von Ostern berechnen (westlich und orthodox). Sie kennt keine Feiertage, Regionen oder Personen. Noch nicht veröffentlicht.
+
+## English
+
+A small library: convert a day between calendar systems (Gregorian, Hebrew, Islamic, Julian, Chinese, Coptic, Ethiopic, Persian and more) and compute the movable date of Easter (Western and Orthodox). It knows nothing about holidays, regions or people. Not released yet.
+
+## For developers
+
+- Crate `fs-calendar-systems`. `CalendarSystem` is a checked BCP 47 `-u-ca-` keyword, resolved by one registry to an object behind the trait `System`; `SystemDate` is a day that exists in its system and converts to and from `fs_types::Date`; `Computus` has the objects `Western` and `Orthodox`.
+- It stands on `icu_calendar` (ICU4X) and `computus`, both pinned exactly; none of their types is in the interface. The conformance rows are in `fs_calendar_systems::kit`.
+- Licence: MIT OR Apache-2.0 (the ICU4X data is under the Unicode-3.0 licence).
 
 ## Part of FreeSynergy
 
@@ -12,4 +22,4 @@ FreeSynergy is a family of programs that are free for everyone and keep your dat
 
 ## AI participation
 
-This repo was prepared with the help of an AI assistant (Claude, by Anthropic). Texts and plans written by it are marked as such, and a person reviews what is published.
+This repo was written with the help of an AI assistant (Claude, by Anthropic). Texts and code written by it are marked as such, and a person reviews what is published.
