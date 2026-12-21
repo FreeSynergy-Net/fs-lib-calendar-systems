@@ -20,3 +20,11 @@ These are the open items for this repo.
 - [ ] Cited values for the minor systems (tabular Hijri, Persian, Coptic, Ethiopic, Indian, ROC, Buddhist, Japanese): months and days are only covered by round trips and the kit.
 
 Prepared with the help of an AI assistant (Claude).
+- [ ] 21.12. Add a second Easter source before release · Easter tables come from one source that is not independent
+- [ ] 21.12. Calendar systems library · Split: calendar-systems library and sun library; exact pins with deny list first; the project's minimum Rust version rises in one step; one registry for calendar names from the standard keyword list
+- [ ] 21.12. Calendar systems library after the rename round · ICU4X adapter, computus and a test kit for the calendar systems library; starts after rename round R-2
+- [ ] 21.12. Catalog entry for the calendar registry rows · The 15 system rows sit in one table in the code; a card asks whether they become a catalog entry
+- [ ] 21.12. Decide on dates outside years 0000 to 9999 · Dates outside are refused; ask whether ancient dates need a wider date type (decision needed)
+- [ ] 21.12. Decide on named months · Month number of a SystemMonth is the ICU4X number; decide whether programs need named months (decision needed)
+- [ ] 21.12. LC-2: anniversary helpers · next_after, age_on and the missing-day rule as data, once the observance module needs them
+- [ ] 21.12. Skeletons and main branch only with green CI · Skeletons are created in the build steps; main is created only with green CI with windows on
