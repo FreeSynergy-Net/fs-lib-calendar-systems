@@ -1,5 +1,7 @@
 # fs-lib-calendar-systems
 
+**Moved to [fs-module-observance](https://github.com/FreeSynergy-Net/fs-module-observance)** (crate `fs-module-observance-calendar-systems`, 25.12.2026). This repository is outdated and is not developed further.
+
 Calendar conversion and movable dates for FreeSynergy programs. Built with help from Claude (AI, by Anthropic); a person reviews what is published.
 
 ## Deutsch
