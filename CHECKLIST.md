@@ -13,3 +13,4 @@ These are the open items for this repo.
 - [x] Folded into fs-module-observance as `fs-module-observance-calendar-systems` (2026-12-25); the open cards moved there. This repo is outdated and goes to the user's delete script.
 
 Prepared with the help of an AI assistant (Claude).
+- [ ] 01.01.2027 Old stock of the gate `frozen-dependency` (data/gate-stock.toml of fs-tool-release, repository_id 1496146440): this repo depends on crates of frozen repos and the list allows exactly these places (it may only shrink): fs-kernel-types: fs-kernel-types. Move each dependency to the crate that replaced the frozen one; when a place is gone the gate prints GONE and the entry is struck in a tool head. A NEW dependency on a frozen repo is red.
